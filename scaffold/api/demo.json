@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "id": 1, "title": "First item", "status": "active" },
+    { "id": 2, "title": "Second item", "status": "pending" },
+    { "id": 3, "title": "Third item", "status": "done" }
+  ],
+  "chart": {
+    "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+    "values": [12, 19, 3, 5, 2, 15]
+  }
+}

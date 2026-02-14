@@ -1,0 +1,41 @@
+{
+  "name": "prototype-scaffold",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node vite_server/index.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:e2e": "playwright test",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.24",
+    "axios": "^1.8.1",
+    "chart.js": "^4.5.1",
+    "cookie-parser": "^1.4.6",
+    "express": "5.0.1",
+    "pinia": "3.0.3",
+    "postcss": "^8.5.6",
+    "radix-vue": "^1.9.17",
+    "shadcn-vue": "^2.4.3",
+    "tailwindcss": "^4.1.18",
+    "vue": "^3.5.22",
+    "vue-chartjs": "^5.3.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/test-utils": "^2.4.6",
+    "sass": "^1.93.2",
+    "vike": "0.4.240",
+    "vite": "^7.1.7",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
