@@ -1,0 +1,32 @@
+// Responsive breakpoints
+@mixin mobile {
+  @media (max-width: $screen-tablet - 1) { @content; }
+}
+
+@mixin tablet {
+  @media (min-width: $screen-tablet) and (max-width: $screen-desktop - 1) { @content; }
+}
+
+@mixin desktop {
+  @media (min-width: $screen-desktop) { @content; }
+}
+
+// Text truncation
+@mixin crop-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+// Flex shortcuts
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
